@@ -231,6 +231,6 @@ No. Reverse-engineering tooling is optional.
 No single tool replaces every scene workflow perfectly. The goal of XeCLI is to cover the high-value terminal-first workflows cleanly enough that you do not need to bounce between small one-off utilities for status, dumps, memory work, saves, content, notifications, screenshots, and scripted automation.
 
 ## How can I support the project
-Use the project Ko-fi page:
+Support it on Patreon:
 
-- [ko-fi.com/xecli](https://ko-fi.com/xecli)
+- [patreon.com/c/XeCLI](https://www.patreon.com/c/XeCLI)

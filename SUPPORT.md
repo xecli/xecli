@@ -38,4 +38,4 @@ Support covers XeCLI and its documented integration behavior. Questions specific
 
 ## Support Development
 
-XeCLI is open source and support is community-maintained. If the project is useful to you, you can support continued development on [Ko-fi](https://ko-fi.com/xecli).
+XeCLI is open source and support is community-maintained. If the project is useful to you, you can support continued development on [Patreon](https://www.patreon.com/c/XeCLI).

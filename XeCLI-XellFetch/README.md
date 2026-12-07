@@ -1,4 +1,4 @@
-[![Support XeCLI on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xecli)
+[![Support XeCLI on Patreon](../Assets/readme/button-patreon.svg)](https://www.patreon.com/c/XeCLI)
 
 # XeCLI-XellFetch
 

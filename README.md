@@ -88,6 +88,6 @@ What's new in each version is in [UPDATES.md](UPDATES.md).
 - Questions and help: our [Discord](https://discord.gg/7fyndzCjkk), or read [SUPPORT.md](SUPPORT.md) and open an [issue](https://github.com/xecli/xecli/issues).
 - Security problems: report them privately as described in [SECURITY.md](SECURITY.md). Never post keys or console files in a public issue.
 - Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
-- If XeCLI saves you time, you can support it on [Patreon](https://www.patreon.com/c/XeCLI) or [Ko-fi](https://ko-fi.com/xecli).
+- If XeCLI saves you time, you can support it on [Patreon](https://www.patreon.com/c/XeCLI).
 
 XeCLI is licensed under the [GNU General Public License v3.0](LICENSE). Bundled components and their licences are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

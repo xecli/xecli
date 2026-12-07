@@ -237,7 +237,7 @@ rgh screenshot --out .\screen.png
 - [Repository](https://github.com/xecli/xecli)
 - [GitHub Wiki](https://github.com/xecli/xecli/wiki)
 - [Latest Release](https://github.com/xecli/xecli/releases/latest)
-- [Support XeCLI](https://ko-fi.com/xecli)
+- [Support XeCLI](https://www.patreon.com/c/XeCLI)
 
 ## Legal
 - [Terms of Service](Terms-of-Service)

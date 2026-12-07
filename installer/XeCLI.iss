@@ -131,7 +131,7 @@ Filename: "{app}\XeTerminal.exe"; Description: "{cm:LaunchXeTerminal}"; Flags: n
 [Code]
 const
   PathTaskName = 'modifypath';
-  SupportUrl = 'https://ko-fi.com/xecli';
+  SupportUrl = 'https://www.patreon.com/c/XeCLI';
   UninstallRegistryKey = 'Software\Microsoft\Windows\CurrentVersion\Uninstall\{#Copy(SetupSetting("AppId"), 2)}_is1';
   UserPathsRegistryKey = 'Software\SaveEditors\XeCLI\Installer';
   UninstallRegistryInstallLocationValueName = 'InstallLocation';
