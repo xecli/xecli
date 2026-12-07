@@ -3,48 +3,46 @@
 </p>
 
 <p align="center">
-  A Windows command-line and desktop toolkit for Xbox 360 RGH/JTAG development, diagnostics, file management, and reverse-engineering workflows.
+  Connect to your Xbox 360 RGH/JTAG console from Windows: move files, inspect games and memory, run diagnostics.
 </p>
 
 <p align="center">
-  <a href="https://github.com/xecli/xecli/releases">Downloads</a> ·
+  <a href="https://github.com/xecli/xecli/releases">Download</a> ·
   <a href="https://github.com/xecli/xecli/wiki">Documentation</a> ·
-  <a href="SUPPORT.md">Support</a> ·
-  <a href="SECURITY.md">Security</a>
+  <a href="SUPPORT.md">Get help</a>
 </p>
 
-Use `rgh.exe` for direct commands and automation, or open `XeTerminal.exe` for the connected desktop workspace. Both applications are included in every v2.0.0 package.
+<p align="center">
+  <a href="https://discord.gg/7fyndzCjkk"><img src="Assets/readme/button-discord.svg" width="250" height="40" alt="Join us on Discord"></a>
+  <a href="https://www.patreon.com/c/XeCLI"><img src="Assets/readme/button-patreon.svg" width="250" height="40" alt="Support us on Patreon"></a>
+  <a href="https://x.com/saveeditors"><img src="Assets/readme/button-x.svg" width="250" height="40" alt="Follow us on X: @saveeditors"></a>
+</p>
+
+XeCLI comes as two programs in one download. `rgh.exe` runs from the command line, so every task can go in a script. XeTerminal is the desktop app: it stays connected to your console and shows the same tools in windows.
 
 <p align="center">
-  <img src="Assets/readme/xeterminal-v2.png" alt="XeTerminal showing four of 19 themes: Cyan, Amber, Violet, and Ruby" width="1200">
+  <img src="Assets/readme/xeterminal-v2.png" alt="XeTerminal in four of its 19 themes: Cyan, Amber, Violet and Ruby" width="1200">
 </p>
 
 ## Install
 
-Download XeCLI only from the official [GitHub Releases](https://github.com/xecli/xecli/releases) page. Both packages are self-contained for x64 Windows and do not require a separate .NET installation. Windows 11 is recommended; see [Requirements](#requirements) for supported Windows 10 editions.
+Download XeCLI only from the [Releases](https://github.com/xecli/xecli/releases) page. You don't need to install .NET separately. There are two downloads:
 
-| Package | Choose it for | System behavior |
-| --- | --- | --- |
-| **Installer**: `XeCLI-2.0.0-win-x64-setup.exe` | A standard installed experience | Creates the XeCLI Start menu entry automatically. XeCLI desktop shortcut creation and adding `rgh` to `PATH` are optional. Installed-mode state uses Windows profile folders by default. |
-| **Portable ZIP**: `XeCLI-2.0.0-win-x64.zip` | A movable or self-contained folder | Extract and run `rgh.exe` or `XeTerminal.exe`. It performs no installation or `PATH` changes and stores state under the package-local `UserData` folder by default. |
+- **Installer** (`XeCLI-2.0.0-win-x64-setup.exe`): installs XeCLI and adds it to the Start menu. During setup you can also add a desktop shortcut and put `rgh` on your `PATH`.
+- **Portable ZIP** (`XeCLI-2.0.0-win-x64.zip`): extract it anywhere and run `rgh.exe` or `XeTerminal.exe`. Nothing is installed, and your settings stay in the `UserData` folder next to the programs.
 
-The installer defaults to `%LOCALAPPDATA%\Programs\XeCLI` for the current user or `%ProgramFiles%\XeCLI` for all users; either location can be changed in setup.
-
-> **Unsigned release:** XeCLI v2.0.0 is intentionally unsigned. Windows may display **Unknown Publisher** or a SmartScreen warning. Verify the matching `.sha256` file from the Releases page before running either package.
+XeCLI isn't code-signed, so Windows may warn about an unknown publisher. To check that your download is genuine, compare its hash with the `.sha256` file next to it on the Releases page:
 
 ```powershell
 Get-FileHash .\XeCLI-2.0.0-win-x64-setup.exe -Algorithm SHA256
 Get-Content .\XeCLI-2.0.0-win-x64-setup.exe.sha256
-
-Get-FileHash .\XeCLI-2.0.0-win-x64.zip -Algorithm SHA256
-Get-Content .\XeCLI-2.0.0-win-x64.zip.sha256
 ```
 
-The hash printed by `Get-FileHash` must match the first value in its downloaded checksum file.
+The two values must match. The same works for the ZIP.
 
-## Quick Start
+## First steps
 
-After enabling the installer `PATH` option, close any terminal that was already open before setup and open a new one before running:
+If you put `rgh` on your `PATH` during setup, open a new terminal first, then run:
 
 ```powershell
 rgh health
@@ -52,41 +50,44 @@ rgh start
 rgh status
 ```
 
-`rgh start` discovers a console and saves it as the default target. If discovery is unavailable, set the target directly with `rgh connect <console-ip>`. If you skipped `PATH` registration, run `rgh.exe` from the installation directory you selected. In the portable package, use `.\rgh.exe` instead of `rgh`; launch `.\XeTerminal.exe` for the desktop interface.
+`rgh start` finds your console on the network and remembers it. If it can't find it, connect by address with `rgh connect <console-ip>`. With the portable ZIP, type `.\rgh.exe` instead of `rgh`, or open `.\XeTerminal.exe`.
 
-## Commands
+Every command explains itself with `rgh <command> --help`. The [Beginner Guide](https://github.com/xecli/xecli/wiki/Beginner-Guide) walks you through the rest.
 
-XeCLI has 62 root commands, grouped into console connection, power and launch, live debugging, hardware control, FTP and content, local packages and storage, XeLL, Ghidra and IDA integration, and reporting. Run `rgh <command> --help` for built-in help, or see the [Commands Reference](https://github.com/xecli/xecli/wiki/Commands) and the full [CLI Help Output](https://github.com/xecli/xecli/wiki/CLI-Help).
+## What you need
 
-What changed in v2.0.0 is in [UPDATES.md](UPDATES.md) and the [release notes](https://github.com/xecli/xecli/releases).
+- Windows 11, or Windows 10 Enterprise or LTSC (build 14393 or later), 64-bit
+- An RGH or JTAG Xbox 360 running an XBDM plugin
+- For FTP transfers: a dashboard or DashLaunch with FTP turned on
+- For some commands only: JRPC2 on the console, or Ghidra or IDA on your PC
 
-## Requirements
-
-- x64 Windows 11 is recommended. On Windows 10, Microsoft supports .NET 10 only on eligible Enterprise and LTSC releases (21H2, 1809, and 1607); the installer requires build 14393 or later. See the current [.NET support matrix](https://learn.microsoft.com/dotnet/core/install/windows#supported-versions).
-- An Xbox 360 RGH/JTAG console with a compatible XBDM plugin for live console commands
-- JRPC2 only for command families that use its RPC transport
-- A compatible dashboard or DashLaunch FTP service for FTP workflows
-- A local Ghidra or IDA installation only for the corresponding optional integrations
-
-Run `rgh ftp check` when XBDM works but FTP does not. Run `rgh health` for local configuration, saved-target/profile, and command-log checks without connecting to a console.
+If XBDM works but file transfers don't, run `rgh ftp check`. `rgh health` checks your own setup without needing the console.
 
 ## Documentation
 
-Start with the [Beginner Guide](https://github.com/xecli/xecli/wiki/Beginner-Guide), then use the [Commands Reference](https://github.com/xecli/xecli/wiki/Commands) for task-oriented examples or [CLI Help Output](https://github.com/xecli/xecli/wiki/CLI-Help) for the complete built-in command surface.
+The [wiki](https://github.com/xecli/xecli/wiki) has everything:
 
-Focused guides cover [FTP requirements and file transfer](https://github.com/xecli/xecli/wiki/FTP-and-File-Transfer), [reverse engineering](https://github.com/xecli/xecli/wiki/Reverse-Engineering), [XeLL workflows](https://github.com/xecli/xecli/wiki/XeCLI-XellFetch), [FATX/XTAF](https://github.com/xecli/xecli/wiki/FATX-Manager), and [troubleshooting](https://github.com/xecli/xecli/wiki/Troubleshooting).
+- [Beginner Guide](https://github.com/xecli/xecli/wiki/Beginner-Guide)
+- [Commands](https://github.com/xecli/xecli/wiki/Commands), with examples, and the full [help output](https://github.com/xecli/xecli/wiki/CLI-Help)
+- [FTP and file transfer](https://github.com/xecli/xecli/wiki/FTP-and-File-Transfer)
+- [Reverse engineering](https://github.com/xecli/xecli/wiki/Reverse-Engineering) with Ghidra and IDA
+- [XeLL and XellFetch](https://github.com/xecli/xecli/wiki/XeCLI-XellFetch)
+- [FATX drives](https://github.com/xecli/xecli/wiki/FATX-Manager)
+- [Troubleshooting](https://github.com/xecli/xecli/wiki/Troubleshooting)
 
-## Data and Uninstall
+What's new in each version is in [UPDATES.md](UPDATES.md).
 
-Installed mode stores configuration under `%APPDATA%\XeCLI`, cache and the default command log under `%LOCALAPPDATA%\XeCLI`, and default XeTerminal captures under the Windows Pictures folder at `XeCLI\Captures`. Configured capture or log directories remain where you selected them. Upgrades preserve user settings, and uninstall leaves all of these user-owned locations untouched; remove them manually only when no longer needed.
+## Where your settings live
 
-Portable mode keeps configuration, cache, logs, and default captures under `UserData` beside the executables. Moving the complete extracted folder moves that state with it. In either mode, `XECLI_HOME` overrides the default state roots and stores configuration, cache, logs, and default captures in the directory it names.
+- Installer: settings in `%APPDATA%\XeCLI`, cache and logs in `%LOCALAPPDATA%\XeCLI`, screenshots in `Pictures\XeCLI\Captures`. Updating keeps them, and uninstalling leaves them, so delete them yourself if you no longer need them.
+- Portable ZIP: everything stays in `UserData` next to the programs, so moving the folder moves your settings too.
+- To keep everything in one folder of your choice, set `XECLI_HOME` to that folder.
 
-## Support, Security, and Contributing
+## Help and contributing
 
-- Read [SUPPORT.md](SUPPORT.md) before opening a [GitHub issue](https://github.com/xecli/xecli/issues).
-- Report security concerns through the private process described in [SECURITY.md](SECURITY.md); never place secrets or sensitive console files in a public issue.
-- Contributions are welcome under [CONTRIBUTING.md](CONTRIBUTING.md).
-- If XeCLI saves you time, you can support development on [Ko-fi](https://ko-fi.com/xecli).
+- Questions and help: our [Discord](https://discord.gg/7fyndzCjkk), or read [SUPPORT.md](SUPPORT.md) and open an [issue](https://github.com/xecli/xecli/issues).
+- Security problems: report them privately as described in [SECURITY.md](SECURITY.md). Never post keys or console files in a public issue.
+- Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+- If XeCLI saves you time, you can support it on [Patreon](https://www.patreon.com/c/XeCLI) or [Ko-fi](https://ko-fi.com/xecli).
 
-XeCLI is licensed under the [GNU General Public License v3.0](LICENSE). Dependency and bundled-component provenance is documented in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+XeCLI is licensed under the [GNU General Public License v3.0](LICENSE). Bundled components and their licences are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
