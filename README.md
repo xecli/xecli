@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="Assets/xecli-wordmark.png" alt="XeCLI logo" width="360">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Assets/xecli-wordmark-white.png">
+    <img src="Assets/xecli-wordmark-dark.png" alt="XeCLI" width="360">
+  </picture>
 </p>
 
 <p align="center">
@@ -18,10 +21,10 @@
   <a href="https://x.com/saveeditors"><img src="Assets/readme/button-x.svg" width="250" height="40" alt="Follow us on X: @saveeditors"></a>
 </p>
 
-XeCLI comes as two programs in one download. `rgh.exe` runs from the command line, so every task can go in a script. XeTerminal is the desktop app: it stays connected to your console and shows the same tools in windows.
+XeCLI comes as two programs in one download. `rgh.exe` runs from the command line, so every task can go in a script. XeTerminal is the desktop app: it stays connected to your console and shows the same tools in windows, in any of its 19 colour themes.
 
 <p align="center">
-  <img src="Assets/readme/xeterminal-v2.png" alt="XeTerminal in four of its 19 themes: Cyan, Amber, Violet and Ruby" width="1200">
+  <img src="Assets/readme/xeterminal.png" alt="XeTerminal connected to a console, in the Cyan theme" width="790">
 </p>
 
 ## Install
