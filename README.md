@@ -23,10 +23,6 @@
 
 XeCLI comes as two programs in one download. `rgh.exe` runs from the command line, so every task can go in a script. XeTerminal is the desktop app: it stays connected to your console and shows the same tools in windows, in any of its 19 colour themes.
 
-<p align="center">
-  <img src="Assets/readme/xeterminal.png" alt="XeTerminal connected to a console, in the Cyan theme" width="790">
-</p>
-
 ## Install
 
 Download XeCLI only from the [Releases](https://github.com/xecli/xecli/releases) page. You don't need to install .NET separately. There are two downloads:
