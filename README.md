@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/7fyndzCjkk"><img src="Assets/readme/button-discord.svg" width="250" height="40" alt="Join us on Discord"></a>
+  <a href="https://discord.gg/ANHJMytHd7"><img src="Assets/readme/button-discord.svg" width="250" height="40" alt="Join us on Discord"></a>
   <a href="https://www.patreon.com/c/XeCLI"><img src="Assets/readme/button-patreon.svg" width="250" height="40" alt="Support us on Patreon"></a>
   <a href="https://x.com/saveeditors"><img src="Assets/readme/button-x.svg" width="250" height="40" alt="Follow us on X: @saveeditors"></a>
 </p>
@@ -87,7 +87,7 @@ What's new in each version is in [UPDATES.md](UPDATES.md).
 
 ## Help and contributing
 
-- Questions and help: our [Discord](https://discord.gg/7fyndzCjkk), or read [SUPPORT.md](SUPPORT.md) and open an [issue](https://github.com/xecli/xecli/issues).
+- Questions and help: our [Discord](https://discord.gg/ANHJMytHd7), or read [SUPPORT.md](SUPPORT.md) and open an [issue](https://github.com/xecli/xecli/issues).
 - Security problems: report them privately as described in [SECURITY.md](SECURITY.md). Never post keys or console files in a public issue.
 - Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 - If XeCLI saves you time, you can support it on [Patreon](https://www.patreon.com/c/XeCLI).
