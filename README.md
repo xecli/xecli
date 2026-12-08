@@ -23,6 +23,9 @@
 
 XeCLI comes as two programs in one download. `rgh.exe` runs from the command line, so every task can go in a script. XeTerminal is the desktop app: it stays connected to your console and shows the same tools in windows, in any of its 19 colour themes.
 
+> [!TIP]
+> **Also from XeCLI: Modern Warfare 3 modding on the Xbox 360 (TU24).** [CodXe IW5](https://github.com/xecli/codxe/tree/iw5) (the console plugin), [OpenAssetTools IW5 Xbox 360](https://github.com/xecli/OpenAssetTools/tree/iw5-xenon) (the PC tools), [Bot Warfare SE](https://github.com/xecli/iw5-bot-warfare-xenon/tree/xenonse), the [IW5 Xbox Script Collection](https://github.com/xecli/IW5-Xbox-Script-Collection/tree/xbox-ports), the [Starter Pack](https://github.com/xecli/iw5-xbox-starter-pack) and the [Retro Pack](https://github.com/xecli/retro-pack/tree/xbox) port. All of them are listed on [xecli.github.io](https://xecli.github.io).
+
 ## Install
 
 Download XeCLI only from the [Releases](https://github.com/xecli/xecli/releases) page. You don't need to install .NET separately. There are two downloads:
