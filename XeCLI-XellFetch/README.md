@@ -102,5 +102,5 @@ Hdd1:\Content\0000000000000000\C0DE9999\00007000\XeLLLaunch
 - A new build can vary with its host toolchain and archive implementation. The shipped payload is checksum-locked by `SHA256SUMS.txt`, and the source package states its reproducibility scope without claiming an arbitrary host will produce byte-identical output.
 - QuickBoot package creation uses the source-built X360 library version `1.0.0.42`, SHA-256 `F90691B92A91FFA941BB111039DE031907A82A510C777231FE9C6D356DA437A9`. It is a host-side package builder and is never installed on the console.
 - `tools/build-quickboot.ps1` resolves the library from the main repository by default. A standalone checkout can pass `-X360DllPath` pointing to the verified `X360.dll` built from `third_party/X360`.
-- Complete X360 source, GPLv3 terms, upstream provenance, XeCLI modifications, deterministic build instructions, and the exact source manifest are kept together under `third_party/X360`.
+- Complete X360 source, GPLv3 terms, the provenance of the original library by DJ Shepherd, XeCLI modifications, deterministic build instructions, and the exact source manifest are kept together under `third_party/X360`.
 - Full authorization, source/binary status, and component responsibility are recorded in the repository-level `THIRD-PARTY-NOTICES.md`.
